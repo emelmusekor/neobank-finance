@@ -144,7 +144,7 @@ ol.steps li:last-child { padding-bottom: 0; }
 .parts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 .parts a { display: block; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; text-decoration: none; color: var(--ink); }
 .parts a:hover { border-color: var(--blue); }
-.parts .n { font-size: 13px; font-weight: 700; color: var(--blue); }
+.parts .n { font-size: 13px; font-weight: 700; color: #0066bd; }
 .parts h3 { font-size: 21px; margin: 4px 0 8px; }
 .parts p { font-size: 15.5px; color: var(--sub); margin: 0; line-height: 1.6; }
 .cover .fig { margin-top: 22px; }
@@ -217,10 +217,10 @@ body.m .botbar {
   background: rgba(255, 255, 255, 0.96); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-top: 1px solid var(--line);
 }
 .botbar a { display: flex; align-items: center; justify-content: center; gap: 6px; height: 46px; border-radius: 14px; text-decoration: none; font-weight: 700; font-size: 16px; color: var(--ink); background: #f1f3f6; touch-action: manipulation; }
-.botbar a.next { background: var(--blue); color: #fff; }
+.botbar a.next { background: #0066bd; color: #fff; }
 .botbar a.off { visibility: hidden; }
 .botbar a:active { transform: scale(0.97); }
-.botbar .pg { font-size: 14px; font-weight: 700; color: var(--mute); font-variant-numeric: tabular-nums; padding: 0 6px; }
+.botbar .pg { font-size: 14px; font-weight: 700; color: var(--sub); font-variant-numeric: tabular-nums; padding: 0 6px; }
 
 body.m .side {
   left: max(0px, calc(50% - var(--phone) / 2)); width: min(86vw, 320px); border-right: 0; border-radius: 0 22px 22px 0;
