@@ -311,3 +311,5 @@ body.m .pager { display: none; }
   .main { margin: 0; max-width: none; }
   .ch { display: block; page-break-after: always; }
 }
+
+@media print { * { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
