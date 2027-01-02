@@ -1,8 +1,8 @@
 @import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css");
 
 :root {
-  --blue: #008cff;
-  --blue-2: #33a4ff;
+  --blue: #006ad4;
+  --blue-2: #1a80e6;
   --blue-soft: #e8f4ff;
   --ink: #1a1d21;
   --sub: #5b6470;
@@ -10,10 +10,10 @@
   --line: #e6e9ee;
   --bg: #f7f8fa;
   --card: #ffffff;
-  --green: #16a34a;
+  --green: #12813c;
   --green-soft: #e9f9ef;
   --amber-soft: #fff7d6;
-  --red: #e5484d;
+  --red: #d6343a;
   --radius: 20px;
   --side: 280px;
   --phone: 480px;
@@ -140,7 +140,7 @@ ol.steps li:last-child { padding-bottom: 0; }
 .cover { max-width: 1080px; padding-top: 40px; }
 .hero { background: linear-gradient(135deg, var(--blue), var(--blue-2)); color: #fff; border-radius: 28px; padding: 54px 52px 48px; margin-bottom: 22px; }
 .hero h1 { font-size: 52px; margin-bottom: 14px; }
-.hero p { font-size: 22px; margin: 0; opacity: 0.95; }
+.hero p { font-size: 22px; margin: 0; }
 .parts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 .parts a { display: block; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; text-decoration: none; color: var(--ink); }
 .parts a:hover { border-color: var(--blue); }

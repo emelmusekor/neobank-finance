@@ -164,7 +164,7 @@
 .split { display: flex; height: 54px; border-radius: 14px; overflow: hidden; background: var(--bg); }
 .split i { display: grid; place-items: center; font-style: normal; color: #fff; font-weight: 800; font-size: 15px; width: 0; white-space: nowrap; overflow: hidden; transition: width 1.1s cubic-bezier(0.2, 0.8, 0.2, 1); }
 .ch.play .split i { width: var(--w); }
-.split .a { background: #8b94a1; }
+.split .a { background: #667080; }
 .split .b { background: var(--blue); transition-delay: 0.25s; }
 .split .c { background: var(--green); transition-delay: 0.5s; }
 .split .d { background: #f5b301; color: #5c4300; transition-delay: 0.5s; }
