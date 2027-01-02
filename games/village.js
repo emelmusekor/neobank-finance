@@ -45,7 +45,7 @@
     var body = ui.frame(root, {
       badge: "시뮬레이션",
       title: "백 명 마을",
-      sub: "두 마을에 똑같은 사고가 일어납니다. 보험이 있을 때와 없을 때를 견주어 봅니다."
+      sub: "두 마을에 똑같은 사고가 일어납니다. 보험이 있을 때와 없을 때를 비교해 봅니다."
     });
 
     var msg = el("div", { class: "gm-msg" });
@@ -346,7 +346,7 @@
       ]));
       result.classList.remove("gm-hide");
       ui.replay(result, "is-in");
-      setMsg("", "10년이 지났습니다. 아래 표에서 두 마을을 견주어 봅니다.");
+      setMsg("", "10년이 지났습니다. 아래 표에서 두 마을을 비교해 봅니다.");
     }
 
     function start() {
@@ -357,7 +357,7 @@
       [VA, VB].forEach(function (v) {
         v.cells.forEach(function (cell) { cell.classList.remove("is-hit", "is-heal", "is-broke", "is-debt"); });
       });
-      setMsg("", "목표: 두 마을에서 10년을 보내고, 누가 얼마나 가졌는지 견주어 봅니다. 해마다 100명 가운데 3명꼴로 300만 원짜리 사고가 납니다.");
+      setMsg("", "목표: 두 마을에서 10년을 보내고, 누가 얼마나 가졌는지 비교해 봅니다. 해마다 100명 가운데 3명꼴로 300만 원짜리 사고가 납니다.");
       renderCells(null, false);
       renderStats(false);
       renderButtons();

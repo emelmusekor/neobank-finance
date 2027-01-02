@@ -332,7 +332,7 @@
       if (!resA || !resB) return;
       endBox.innerHTML = "";
       endBox.appendChild(el("div", { class: "gm-result bt-result" }, [
-        el("h4", { text: "두 시장을 견주어 봅니다" }),
+        el("h4", { text: "두 시장을 비교해 봅니다" }),
         el("div", { class: "bt-cmp" }, [
           compare("거래 횟수", resA.trades, resB.trades, "번"),
           compare("걸린 시간", resA.sec, resB.sec, "초")

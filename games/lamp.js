@@ -416,7 +416,7 @@
       ]));
       result.classList.remove("gm-hide");
       ui.replay(result, "is-in");
-      setMsg("", "6회가 끝났습니다. 아래에서 자율 모금과 세금을 견주어 봅니다.");
+      setMsg("", "6회가 끝났습니다. 아래에서 자율 모금과 세금을 비교해 봅니다.");
     }
 
     function start() {

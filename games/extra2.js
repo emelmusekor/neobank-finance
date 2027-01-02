@@ -11,7 +11,7 @@
   /* ───────── 예금과 적금 이자 ───────── */
   Games.savings = function (root, ui) {
     var el = ui.el;
-    var body = ui.frame(root, { badge: "체험", title: "예금과 적금, 이자 견주기", sub: "같은 금리로 1년 동안 같은 돈을 넣어도 이자는 절반쯤 차이 납니다." });
+    var body = ui.frame(root, { badge: "체험", title: "예금과 적금의 이자 비교하기", sub: "같은 금리로 1년 동안 같은 돈을 넣어도 이자는 절반쯤 차이 납니다." });
     var st = { r: 5, m: 10 };
     function field(label, key, min, max, step, unit) {
       var out = el("output");
@@ -40,7 +40,7 @@
       dPrin.textContent = ui.fmt(prin) + "원"; sPrin.textContent = ui.fmt(prin) + "원";
       dInt.textContent = ui.fmt(di) + "원"; sInt.textContent = ui.fmt(si) + "원";
       dNet.textContent = ui.fmt(di * 0.846) + "원"; sNet.textContent = ui.fmt(si * 0.846) + "원";
-      ratio.textContent = "적금 이자는 예금 이자의 " + Math.round((si / di) * 100) + "%입니다. 원금에 견주면 연 " + ((si / prin) * 100).toFixed(2) + "%를 받은 셈입니다.";
+      ratio.textContent = "적금 이자는 예금 이자의 " + Math.round((si / di) * 100) + "%입니다. 넣은 돈 전체로 계산하면 연 " + ((si / prin) * 100).toFixed(2) + "%를 받은 셈입니다.";
     }
     function side(title, cap, kind, a, b, c) {
       return el("div", { class: "side2" }, [
